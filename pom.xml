@@ -92,7 +92,7 @@
         <lutece.plugin-htmltopdf.version>1.0.1</lutece.plugin-htmltopdf.version>
         <lutece.module-workflow-formstopdf.version>1.2.0</lutece.module-workflow-formstopdf.version>
         <lutece.module-unittree-notification.version>[1.0.2]</lutece.module-unittree-notification.version>
-        <lutece.module-notifygru-forms.version>1.2.4</lutece.module-notifygru-forms.version>
+        <lutece.module-notifygru-forms.version>[1.3.0-SNAPSHOT,1.9.9]</lutece.module-notifygru-forms.version>
 
         <!-- Lutece appointment -->
         <lutece.plugin-appointment.version>3.0.13</lutece.plugin-appointment.version>
@@ -102,7 +102,7 @@
         <lutece.module-appointment-desk.version>1.0.5</lutece.module-appointment-desk.version>
         <lutece.module-workflow-appointment.version>3.1.0</lutece.module-workflow-appointment.version>
         <lutece.module-notifygru-appointment.version>3.0.5</lutece.module-notifygru-appointment.version>
-        <lutece.module-appointmentgru.version>2.0.8</lutece.module-appointmentgru.version>
+        <lutece.module-appointmentgru.version>[2.1.0-SNAPSHOT,2.9.9]</lutece.module-appointmentgru.version>
 
         <!-- Lutece editorial -->
         <lutece.plugin-blog.version>3.0.8</lutece.plugin-blog.version>
@@ -124,7 +124,7 @@
 
         <!-- GRU / notification -->
         <lutece.module-workflow-notifygru.version>2.1.13</lutece.module-workflow-notifygru.version>
-        <lutece.plugin-modulenotifygrumappingmanager.version>[2.0.3]</lutece.plugin-modulenotifygrumappingmanager.version>
+        <lutece.plugin-modulenotifygrumappingmanager.version>[2.1.0-SNAPSHOT,2.9.9]</lutece.plugin-modulenotifygrumappingmanager.version>
 
         <!-- Address & cartography -->
         <lutece.plugin-address.version>[1.1.1]</lutece.plugin-address.version>
