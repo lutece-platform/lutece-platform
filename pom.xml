@@ -96,8 +96,8 @@
         <lutece.module-workflow-unittree-userassignment.version>2.0.1-SNAPSHOT</lutece.module-workflow-unittree-userassignment.version>
         <lutece.plugin-userassignment.version>2.0.1-SNAPSHOT</lutece.plugin-userassignment.version>
         <lutece.module-workflow-userassignment.version>3.1.0-SNAPSHOT</lutece.module-workflow-userassignment.version>
-        <lutece.module-notifygru-forms.version>2.1.0-SNAPSHOT</lutece.module-notifygru-forms.version>
-        <lutece.plugin-modulenotifygrumappingmanager.version>3.1.0-SNAPSHOT</lutece.plugin-modulenotifygrumappingmanager.version>
+        <lutece.module-notifygru-forms.version>[2.1.0-SNAPSHOT,)</lutece.module-notifygru-forms.version>
+        <lutece.plugin-modulenotifygrumappingmanager.version>[3.1.0-SNAPSHOT,)</lutece.plugin-modulenotifygrumappingmanager.version>
         <lutece.plugin-accesscontrol.version>2.1.0-SNAPSHOT</lutece.plugin-accesscontrol.version>
 
         <!-- Address -->
@@ -129,7 +129,7 @@
 	    <lutece.module-appointment-solr.version>4.1.0-SNAPSHOT</lutece.module-appointment-solr.version>
 	    <lutece.module-appointment-leaflet.version>4.1.0-SNAPSHOT</lutece.module-appointment-leaflet.version>
 	    <lutece.module-elasticdata-appointment.version>4.0.1-SNAPSHOT</lutece.module-elasticdata-appointment.version>
-        <lutece.module-appointmentgru.version>3.0.1-SNAPSHOT</lutece.module-appointmentgru.version>
+        <lutece.module-appointmentgru.version>[3.1.0-SNAPSHOT,)</lutece.module-appointmentgru.version>
         <lutece.module-appointment-filling.version>4.0.1-SNAPSHOT</lutece.module-appointment-filling.version>
         <lutece.module-notifygru-appointment.version>4.1.0-SNAPSHOT</lutece.module-notifygru-appointment.version>
         <lutece.module-workflow-appointmentants.version>2.1.0-SNAPSHOT</lutece.module-workflow-appointmentants.version>
