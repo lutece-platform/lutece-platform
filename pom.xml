@@ -3,7 +3,7 @@
     <parent>
         <artifactId>lutece-global-pom</artifactId>
         <groupId>fr.paris.lutece.tools</groupId>
-        <version>8.0.3</version>
+        <version>8.1.0-SNAPSHOT</version>
         <relativePath/>
     </parent>
 
@@ -65,15 +65,15 @@
 
         <!-- Lutece core -->
         <lutece.core.version>8.1.0-SNAPSHOT</lutece.core.version>
-        <lutece.library-lutece-unit-testing-common.version>1.0.0</lutece.library-lutece-unit-testing-common.version>
+        <lutece.library-lutece-unit-testing-common.version>1.0.1-SNAPSHOT</lutece.library-lutece-unit-testing-common.version>
         <lutece.library-lucene.version>6.0.1-SNAPSHOT</lutece.library-lucene.version>
         <lutece.library-user-api.version>2.0.1-SNAPSHOT</lutece.library-user-api.version>
-        <lutece.library-rbac-api.version>2.0.0</lutece.library-rbac-api.version>
+        <lutece.library-rbac-api.version>2.0.1-SNAPSHOT</lutece.library-rbac-api.version>
         <lutece.library-workflow-core.version>4.0.3-SNAPSHOT</lutece.library-workflow-core.version>
-        <lutece.library-workgroup-api.version>2.0.0</lutece.library-workgroup-api.version>
-        <lutece.library-priority-extension.version>1.0.0</lutece.library-priority-extension.version>
+        <lutece.library-workgroup-api.version>2.0.1-SNAPSHOT</lutece.library-workgroup-api.version>
+        <lutece.library-priority-extension.version>1.0.1-SNAPSHOT</lutece.library-priority-extension.version>
         <lutece.library-freemarker.version>2.2.0-SNAPSHOT</lutece.library-freemarker.version>
-        <lutece.library-lutece-resources.version>1.0.0</lutece.library-lutece-resources.version>
+        <lutece.library-lutece-resources.version>1.0.1-SNAPSHOT</lutece.library-lutece-resources.version>
         
         <!-- Lutece forms -->
         <lutece.plugin-forms.version>4.1.0-SNAPSHOT</lutece.plugin-forms.version>
@@ -83,7 +83,7 @@
         <lutece.plugin-workflow.version>7.1.0-SNAPSHOT</lutece.plugin-workflow.version>
         <lutece.module-workflow-upload.version>2.1.0-SNAPSHOT</lutece.module-workflow-upload.version>
         <lutece.plugin-mermaidjs.version>2.1.0-SNAPSHOT</lutece.plugin-mermaidjs.version>
-        <lutece.library-signrequest.version>4.0.0</lutece.library-signrequest.version>
+        <lutece.library-signrequest.version>4.0.1-SNAPSHOT</lutece.library-signrequest.version>
         <lutece.library-jwt.version>3.0.1-SNAPSHOT</lutece.library-jwt.version>
         <lutece.module-workflow-forms-automatic-assignment.version>3.1.0-SNAPSHOT</lutece.module-workflow-forms-automatic-assignment.version>
         <lutece.module-workflow-formstopdf.version>2.1.0-SNAPSHOT</lutece.module-workflow-formstopdf.version>
@@ -112,8 +112,8 @@
 
         <!-- GRU -->
         <lutece.module-workflow-notifygru.version>3.1.0-SNAPSHOT</lutece.module-workflow-notifygru.version>
-        <lutece.library-notifygru.version>2.0.1</lutece.library-notifygru.version>
-        <lutece.library-grubusiness.version>2.0.0</lutece.library-grubusiness.version>
+        <lutece.library-notifygru.version>2.0.2-SNAPSHOT</lutece.library-notifygru.version>
+        <lutece.library-grubusiness.version>2.0.1-SNAPSHOT</lutece.library-grubusiness.version>
         <!-- Lutece appointment -->
         <lutece.plugin-appointment.version>4.1.0-SNAPSHOT</lutece.plugin-appointment.version>
         <lutece.module-workflow-appointment.version>4.1.0-SNAPSHOT</lutece.module-workflow-appointment.version>
@@ -166,7 +166,7 @@
         <lutece.module-mylutece-users.version>2.1.0-SNAPSHOT</lutece.module-mylutece-users.version>
         <lutece.plugin-automaticroleprovider.version>2.0.1-SNAPSHOT</lutece.plugin-automaticroleprovider.version>
         <lutece.module-mylutece-database.version>7.1.0-SNAPSHOT</lutece.module-mylutece-database.version>
-        <lutece.module-mylutece-cacheuserattribute.version>2.0.0</lutece.module-mylutece-cacheuserattribute.version>
+        <lutece.module-mylutece-cacheuserattribute.version>2.0.1-SNAPSHOT</lutece.module-mylutece-cacheuserattribute.version>
         <lutece.module-mylutece-oauth2.version>3.1.0-SNAPSHOT</lutece.module-mylutece-oauth2.version>
         <lutece.plugin-oauth2.version>3.1.0-SNAPSHOT</lutece.plugin-oauth2.version>
         <lutece.plugin-termofservice.version>2.1.0-SNAPSHOT</lutece.plugin-termofservice.version>
@@ -194,11 +194,11 @@
         <lutece.plugin-galleryimage.version>2.1.0-SNAPSHOT</lutece.plugin-galleryimage.version>
         <lutece.library-httpaccess.version>4.0.2-SNAPSHOT</lutece.library-httpaccess.version>
         <lutece.library-core-utils.version>1.0.2-SNAPSHOT</lutece.library-core-utils.version>
-        <lutece.library-cache-hazelcast.version>1.0.0</lutece.library-cache-hazelcast.version>
+        <lutece.library-cache-hazelcast.version>1.0.1-SNAPSHOT</lutece.library-cache-hazelcast.version>
         <lutece.plugin-liquibase.version>2.0.3-SNAPSHOT</lutece.plugin-liquibase.version>
         <lutece.library-sql-utils.version>2.1.0</lutece.library-sql-utils.version>
         <lutece.library-configsource-vault.version>2.0.2-SNAPSHOT</lutece.library-configsource-vault.version>
-        <lutece.plugin-quartz-scheduler.version>1.0.1</lutece.plugin-quartz-scheduler.version>
+        <lutece.plugin-quartz-scheduler.version>1.0.2-SNAPSHOT</lutece.plugin-quartz-scheduler.version>
         <lutece.plugin-systeminfo.version>4.1.0-SNAPSHOT</lutece.plugin-systeminfo.version>
         <lutece.plugin-rest.version>4.1.0-SNAPSHOT</lutece.plugin-rest.version>
         <lutece.plugin-sitelabels.version>3.1.0-SNAPSHOT</lutece.plugin-sitelabels.version>
@@ -207,7 +207,7 @@
         <lutece.module-forms-cartography-explorer.version>2.0.0-SNAPSHOT</lutece.module-forms-cartography-explorer.version>        
         <lutece.module-cartography-solr.version>2.0.1-SNAPSHOT</lutece.module-cartography-solr.version>
         -->
-        <lutece.module-forms-solr.version>2.0.0</lutece.module-forms-solr.version>
+        <lutece.module-forms-solr.version>2.0.1-SNAPSHOT</lutece.module-forms-solr.version>
         <lutece.plugin-solr.version>5.1.0-SNAPSHOT</lutece.plugin-solr.version>
         <!--
         <lutece.plugin-parser.version>2.0.0</lutece.plugin-parser.version>
@@ -228,7 +228,7 @@
        	-->
 		<lutece.module-seo-blog.version>2.1.0-SNAPSHOT</lutece.module-seo-blog.version>
         <lutece.module-seo-robots.version>2.1.0-SNAPSHOT</lutece.module-seo-robots.version>
-        <lutece.plugin-health.version>1.0.1</lutece.plugin-health.version>
+        <lutece.plugin-health.version>1.0.2-SNAPSHOT</lutece.plugin-health.version>
     </properties>
 
     <build>
