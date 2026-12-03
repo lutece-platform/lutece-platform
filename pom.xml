@@ -129,7 +129,7 @@
 	    <lutece.module-appointment-solr.version>4.1.0-SNAPSHOT</lutece.module-appointment-solr.version>
 	    <lutece.module-appointment-leaflet.version>4.1.0-SNAPSHOT</lutece.module-appointment-leaflet.version>
 	    <lutece.module-elasticdata-appointment.version>4.0.1-SNAPSHOT</lutece.module-elasticdata-appointment.version>
-        <lutece.module-appointmentgru.version>3.0.1-SNAPSHOT</lutece.module-appointmentgru.version>
+        <lutece.module-appointmentgru.version>3.1.0-SNAPSHOT</lutece.module-appointmentgru.version>
         <lutece.module-appointment-filling.version>4.0.1-SNAPSHOT</lutece.module-appointment-filling.version>
         <lutece.module-notifygru-appointment.version>4.1.0-SNAPSHOT</lutece.module-notifygru-appointment.version>
         <lutece.module-workflow-appointmentants.version>2.1.0-SNAPSHOT</lutece.module-workflow-appointmentants.version>
