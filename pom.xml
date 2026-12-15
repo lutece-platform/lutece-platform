@@ -115,7 +115,7 @@
         <lutece.library-notifygru.version>2.0.2-beta-01</lutece.library-notifygru.version>
         <lutece.library-grubusiness.version>2.0.1-beta-01</lutece.library-grubusiness.version>
         <!-- Lutece appointment -->
-        <lutece.plugin-appointment.version>4.1.0-SNAPSHOT</lutece.plugin-appointment.version>
+        <lutece.plugin-appointment.version>4.1.0-beta-01</lutece.plugin-appointment.version>
         <lutece.module-workflow-appointment.version>4.1.0-beta-01</lutece.module-workflow-appointment.version>
 		<lutece.module-appointment-management.version>2.1.0-beta-01</lutece.module-appointment-management.version>      
         <lutece.module-appointment-desk.version>2.1.0-beta-01</lutece.module-appointment-desk.version>
@@ -171,7 +171,7 @@
         <lutece.plugin-oauth2.version>3.1.0-beta-01</lutece.plugin-oauth2.version>
         <lutece.plugin-termofservice.version>2.1.0-beta-01</lutece.plugin-termofservice.version>
         <lutece.plugin-adminauthenticationwsso.version>3.1.0-beta-01</lutece.plugin-adminauthenticationwsso.version>
-        <lutece.plugin-myluteceaccessrules.version>2.1.0-SNAPSHOT</lutece.plugin-myluteceaccessrules.version>
+        <lutece.plugin-myluteceaccessrules.version>2.1.0-beta-01</lutece.plugin-myluteceaccessrules.version>
         <lutece.plugin-profiles.version>5.1.0-beta-01</lutece.plugin-profiles.version>
 
         <!-- ELK -->
@@ -195,7 +195,7 @@
         <lutece.library-httpaccess.version>4.0.2-beta-01</lutece.library-httpaccess.version>
         <lutece.library-core-utils.version>1.0.2</lutece.library-core-utils.version>
         <lutece.library-cache-hazelcast.version>1.0.1-beta-01</lutece.library-cache-hazelcast.version>
-        <lutece.plugin-liquibase.version>2.0.3-SNAPSHOT</lutece.plugin-liquibase.version>
+        <lutece.plugin-liquibase.version>2.0.3-beta-01</lutece.plugin-liquibase.version>
         <lutece.library-sql-utils.version>2.1.0</lutece.library-sql-utils.version>
         <lutece.library-configsource-vault.version>2.0.2-beta-01</lutece.library-configsource-vault.version>
         <lutece.plugin-quartz-scheduler.version>1.0.2-beta-01</lutece.plugin-quartz-scheduler.version>
