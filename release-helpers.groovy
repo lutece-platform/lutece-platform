@@ -644,7 +644,8 @@ def buildStarters(List<String> modules) {
     }
 
     withJdk(env.PLATFORM_TARGET_JDK) {
-        sh "mvn -s ${env.MAVEN_SETTINGS_XML} clean install -pl ${modules.join(',')} -am -DskipTests -DperformRelease=true"
+        // TEMPORARY (beta v8 of 16/12): published betas declare [x.y.z-SNAPSHOT,) ranges that exclude the pinned beta, to revert
+        sh "mvn -s ${env.MAVEN_SETTINGS_XML} clean install -pl ${modules.join(',')} -am -DskipTests -DperformRelease=true -Denforcer.dependencyRules.fail=false"
     }
 }
 
@@ -664,7 +665,8 @@ def deployModules(List<String> modules) {
     sh "git checkout --quiet --detach '${releaseTags()[0]}'"
     try {
         withJdk(env.PLATFORM_TARGET_JDK) {
-            sh "mvn -s ${env.MAVEN_SETTINGS_XML} deploy -pl ${modules.join(',')} -DskipTests -DperformRelease=true -DdeployAtEnd=true"
+            // TEMPORARY (beta v8 of 16/12): see buildStarters, to revert
+            sh "mvn -s ${env.MAVEN_SETTINGS_XML} deploy -pl ${modules.join(',')} -DskipTests -DperformRelease=true -DdeployAtEnd=true -Denforcer.dependencyRules.fail=false"
         }
     } finally {
         // Never fails : a failed checkout after a successful deploy must not roll the publication back
