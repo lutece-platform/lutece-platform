@@ -113,7 +113,7 @@
         <!-- GRU -->
         <lutece.module-workflow-notifygru.version>3.1.0-SNAPSHOT</lutece.module-workflow-notifygru.version>
         <lutece.library-notifygru.version>2.0.2-beta-01</lutece.library-notifygru.version>
-        <lutece.library-grubusiness.version>2.0.1-beta-01</lutece.library-grubusiness.version>
+        <lutece.library-grubusiness.version>2.1.0-SNAPSHOT</lutece.library-grubusiness.version>
         <!-- Lutece appointment -->
         <lutece.plugin-appointment.version>4.1.0-SNAPSHOT</lutece.plugin-appointment.version>
         <lutece.module-workflow-appointment.version>4.1.0-beta-01</lutece.module-workflow-appointment.version>
@@ -141,7 +141,7 @@
         <!-- Lutece Editorial -->
         <lutece.plugin-html.version>6.1.0-beta-01</lutece.plugin-html.version>
         <lutece.plugin-htmlpage.version>6.1.0-beta-01</lutece.plugin-htmlpage.version>
-        <lutece.plugin-contact.version>6.1.0-beta-01</lutece.plugin-contact.version>
+        <lutece.plugin-contact.version>6.1.0-SNAPSHOT</lutece.plugin-contact.version>
         <lutece.plugin-menus.version>3.1.0-beta-01</lutece.plugin-menus.version>
         <lutece.plugin-blog.version>4.1.0-SNAPSHOT</lutece.plugin-blog.version>
         <lutece.plugin-newsletter.version>5.1.0-SNAPSHOT</lutece.plugin-newsletter.version>
