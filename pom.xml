@@ -118,7 +118,7 @@
         <lutece.plugin-appointment.version>4.1.0-SNAPSHOT</lutece.plugin-appointment.version>
         <lutece.module-workflow-appointment.version>4.1.0-beta-01</lutece.module-workflow-appointment.version>
 		<lutece.module-appointment-management.version>2.1.0-beta-01</lutece.module-appointment-management.version>      
-        <lutece.module-appointment-desk.version>2.1.0-beta-01</lutece.module-appointment-desk.version>
+        <lutece.module-appointment-desk.version>2.1.0-SNAPSHOT</lutece.module-appointment-desk.version>
         <lutece.module-appointment-mydashboard.version>4.1.0-beta-01</lutece.module-appointment-mydashboard.version>
         <lutece.module-appointment-resource.version>4.1.0-beta-01</lutece.module-appointment-resource.version>
         <lutece.module-appointment-ants.version>2.1.0-beta-01</lutece.module-appointment-ants.version>
@@ -132,7 +132,7 @@
         <lutece.module-appointmentgru.version>3.1.0-SNAPSHOT</lutece.module-appointmentgru.version>
         <lutece.module-appointment-filling.version>4.0.1-beta-01</lutece.module-appointment-filling.version>
         <lutece.module-notifygru-appointment.version>4.1.0-SNAPSHOT</lutece.module-notifygru-appointment.version>
-        <lutece.module-workflow-appointmentants.version>2.1.0-beta-01</lutece.module-workflow-appointmentants.version>
+        <lutece.module-workflow-appointmentants.version>2.1.0-SNAPSHOT</lutece.module-workflow-appointmentants.version>
 	    
         <lutece.plugin-resource.version>3.1.0-SNAPSHOT</lutece.plugin-resource.version>
         <lutece.module-resource-adminuser.version>2.1.0-beta-01</lutece.module-resource-adminuser.version>
