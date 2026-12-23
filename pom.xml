@@ -228,7 +228,7 @@
        	-->
 		<lutece.module-seo-blog.version>2.1.0-beta-01</lutece.module-seo-blog.version>
         <lutece.module-seo-robots.version>2.1.0-beta-01</lutece.module-seo-robots.version>
-        <lutece.plugin-health.version>1.0.2-beta-01</lutece.plugin-health.version>
+        <lutece.plugin-health.version>1.0.2-SNAPSHOT</lutece.plugin-health.version>
     </properties>
 
     <build>
