@@ -123,7 +123,7 @@
         <lutece.module-appointment-resource.version>4.1.0-beta-01</lutece.module-appointment-resource.version>
         <lutece.module-appointment-ants.version>2.1.0-beta-01</lutece.module-appointment-ants.version>
         <lutece.module-appointment-alert.version>4.1.0-SNAPSHOT</lutece.module-appointment-alert.version>
-        <lutece.module-appointment-importer.version>2.1.0-beta-01</lutece.module-appointment-importer.version>
+        <lutece.module-appointment-importer.version>2.1.0-SNAPSHOT</lutece.module-appointment-importer.version>
         <lutece.module-appointment-solrsearchapp.version>4.1.0-SNAPSHOT</lutece.module-appointment-solrsearchapp.version>
 		<lutece.module-appointment-rest.version>2.1.0-beta-01</lutece.module-appointment-rest.version>
 	    <lutece.module-appointment-solr.version>4.1.0-beta-01</lutece.module-appointment-solr.version>
