@@ -142,7 +142,7 @@
         <lutece.plugin-html.version>6.1.0-beta-01</lutece.plugin-html.version>
         <lutece.plugin-htmlpage.version>6.1.0-beta-01</lutece.plugin-htmlpage.version>
         <lutece.plugin-contact.version>6.1.0-SNAPSHOT</lutece.plugin-contact.version>
-        <lutece.plugin-menus.version>3.1.0-beta-01</lutece.plugin-menus.version>
+        <lutece.plugin-menus.version>3.1.0-SNAPSHOT</lutece.plugin-menus.version>
         <lutece.plugin-blog.version>4.1.0-SNAPSHOT</lutece.plugin-blog.version>
         <lutece.plugin-newsletter.version>5.1.0-SNAPSHOT</lutece.plugin-newsletter.version>
         <lutece.module-newsletter-blog.version>2.1.0-SNAPSHOT</lutece.module-newsletter-blog.version>
