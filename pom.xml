@@ -116,7 +116,7 @@
         <lutece.library-grubusiness.version>2.1.0-SNAPSHOT</lutece.library-grubusiness.version>
         <!-- Lutece appointment -->
         <lutece.plugin-appointment.version>4.1.0-SNAPSHOT</lutece.plugin-appointment.version>
-        <lutece.module-workflow-appointment.version>4.1.0-beta-01</lutece.module-workflow-appointment.version>
+        <lutece.module-workflow-appointment.version>4.1.0-SNAPSHOT</lutece.module-workflow-appointment.version>
 		<lutece.module-appointment-management.version>2.1.0-beta-01</lutece.module-appointment-management.version>      
         <lutece.module-appointment-desk.version>2.1.0-SNAPSHOT</lutece.module-appointment-desk.version>
         <lutece.module-appointment-mydashboard.version>4.1.0-beta-01</lutece.module-appointment-mydashboard.version>
