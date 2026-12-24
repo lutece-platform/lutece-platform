@@ -136,7 +136,7 @@
 	    
         <lutece.plugin-resource.version>3.1.0-SNAPSHOT</lutece.plugin-resource.version>
         <lutece.module-resource-adminuser.version>2.1.0-beta-01</lutece.module-resource-adminuser.version>
-        <lutece.plugin-mydashboard.version>2.1.0-beta-01</lutece.plugin-mydashboard.version>
+        <lutece.plugin-mydashboard.version>2.1.0-SNAPSHOT</lutece.plugin-mydashboard.version>
 
         <!-- Lutece Editorial -->
         <lutece.plugin-html.version>6.1.0-beta-01</lutece.plugin-html.version>
