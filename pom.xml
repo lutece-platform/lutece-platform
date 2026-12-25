@@ -94,7 +94,7 @@
         <lutece.module-unittree-notification.version>2.1.0-SNAPSHOT</lutece.module-unittree-notification.version>
         <lutece.module-workflow-unittree.version>3.1.0-SNAPSHOT</lutece.module-workflow-unittree.version>
         <lutece.module-workflow-unittree-userassignment.version>2.0.1-SNAPSHOT</lutece.module-workflow-unittree-userassignment.version>
-        <lutece.plugin-userassignment.version>2.0.1-beta-01</lutece.plugin-userassignment.version>
+        <lutece.plugin-userassignment.version>2.0.1-SNAPSHOT</lutece.plugin-userassignment.version>
         <lutece.module-workflow-userassignment.version>3.1.0-SNAPSHOT</lutece.module-workflow-userassignment.version>
         <lutece.module-notifygru-forms.version>2.1.0-SNAPSHOT</lutece.module-notifygru-forms.version>
         <lutece.plugin-modulenotifygrumappingmanager.version>3.1.0-SNAPSHOT</lutece.plugin-modulenotifygrumappingmanager.version>
