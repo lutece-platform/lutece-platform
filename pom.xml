@@ -169,7 +169,7 @@
         <lutece.module-mylutece-cacheuserattribute.version>2.0.1-beta-01</lutece.module-mylutece-cacheuserattribute.version>
         <lutece.module-mylutece-oauth2.version>3.1.0-SNAPSHOT</lutece.module-mylutece-oauth2.version>
         <lutece.plugin-oauth2.version>3.1.0-SNAPSHOT</lutece.plugin-oauth2.version>
-        <lutece.plugin-termofservice.version>2.1.0-beta-01</lutece.plugin-termofservice.version>
+        <lutece.plugin-termofservice.version>2.1.0-SNAPSHOT</lutece.plugin-termofservice.version>
         <lutece.plugin-adminauthenticationwsso.version>3.1.0-beta-01</lutece.plugin-adminauthenticationwsso.version>
         <lutece.plugin-myluteceaccessrules.version>2.1.0-SNAPSHOT</lutece.plugin-myluteceaccessrules.version>
         <lutece.plugin-profiles.version>5.1.0-SNAPSHOT</lutece.plugin-profiles.version>
@@ -180,7 +180,7 @@
         <lutece.module-elasticdata-forms.version>2.1.0-SNAPSHOT</lutece.module-elasticdata-forms.version>
 
         <!-- Kibana -->
-        <lutece.plugin-kibana.version>3.1.0-beta-01</lutece.plugin-kibana.version>
+        <lutece.plugin-kibana.version>3.1.0-SNAPSHOT</lutece.plugin-kibana.version>
         <lutece.module-kibana-forms.version>2.0.2-beta-01</lutece.module-kibana-forms.version>
 
         <!-- Others -->
@@ -200,7 +200,7 @@
         <lutece.library-configsource-vault.version>2.0.2-beta-01</lutece.library-configsource-vault.version>
         <lutece.plugin-quartz-scheduler.version>1.0.2-SNAPSHOT</lutece.plugin-quartz-scheduler.version>
         <lutece.plugin-systeminfo.version>4.1.0-SNAPSHOT</lutece.plugin-systeminfo.version>
-        <lutece.plugin-rest.version>4.1.0-beta-01</lutece.plugin-rest.version>
+        <lutece.plugin-rest.version>4.1.0-SNAPSHOT</lutece.plugin-rest.version>
         <lutece.plugin-sitelabels.version>3.1.0-beta-01</lutece.plugin-sitelabels.version>
         <!--
         <lutece.module-forms-cartography.version>2.0.1-SNAPSHOT</lutece.module-forms-cartography.version>
