@@ -125,7 +125,7 @@
         <lutece.module-appointment-alert.version>4.1.0-SNAPSHOT</lutece.module-appointment-alert.version>
         <lutece.module-appointment-importer.version>2.1.0-SNAPSHOT</lutece.module-appointment-importer.version>
         <lutece.module-appointment-solrsearchapp.version>4.1.0-SNAPSHOT</lutece.module-appointment-solrsearchapp.version>
-		<lutece.module-appointment-rest.version>2.1.0-beta-01</lutece.module-appointment-rest.version>
+		<lutece.module-appointment-rest.version>2.1.0-SNAPSHOT</lutece.module-appointment-rest.version>
 	    <lutece.module-appointment-solr.version>4.1.0-beta-01</lutece.module-appointment-solr.version>
 	    <lutece.module-appointment-leaflet.version>4.1.0-beta-01</lutece.module-appointment-leaflet.version>
 	    <lutece.module-elasticdata-appointment.version>4.0.1-SNAPSHOT</lutece.module-elasticdata-appointment.version>
@@ -192,7 +192,7 @@
         <lutece.plugin-filegenerator.version>3.1.0-SNAPSHOT</lutece.plugin-filegenerator.version>
         <lutece.plugin-htmltopdf.version>2.1.0-SNAPSHOT</lutece.plugin-htmltopdf.version>
         <lutece.plugin-galleryimage.version>2.1.0-SNAPSHOT</lutece.plugin-galleryimage.version>
-        <lutece.library-httpaccess.version>4.0.2-beta-01</lutece.library-httpaccess.version>
+        <lutece.library-httpaccess.version>4.0.2-SNAPSHOT</lutece.library-httpaccess.version>
         <lutece.library-core-utils.version>1.0.3-SNAPSHOT</lutece.library-core-utils.version>
         <lutece.library-cache-hazelcast.version>1.0.1-beta-01</lutece.library-cache-hazelcast.version>
         <lutece.plugin-liquibase.version>2.0.3-SNAPSHOT</lutece.plugin-liquibase.version>
