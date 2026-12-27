@@ -81,7 +81,7 @@
         <lutece.module-forms-breadcrumbaccordion.version>2.1.0-beta-01</lutece.module-forms-breadcrumbaccordion.version>
         <lutece.module-workflow-forms.version>3.1.0-SNAPSHOT</lutece.module-workflow-forms.version>
         <lutece.plugin-workflow.version>7.1.0-SNAPSHOT</lutece.plugin-workflow.version>
-        <lutece.module-workflow-upload.version>2.1.0-beta-01</lutece.module-workflow-upload.version>
+        <lutece.module-workflow-upload.version>2.1.0-SNAPSHOT</lutece.module-workflow-upload.version>
         <lutece.plugin-mermaidjs.version>2.1.0-beta-01</lutece.plugin-mermaidjs.version>
         <lutece.library-signrequest.version>4.0.1-beta-01</lutece.library-signrequest.version>
         <lutece.library-jwt.version>3.0.1-SNAPSHOT</lutece.library-jwt.version>
