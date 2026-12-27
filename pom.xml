@@ -112,7 +112,7 @@
 
         <!-- GRU -->
         <lutece.module-workflow-notifygru.version>3.1.0-SNAPSHOT</lutece.module-workflow-notifygru.version>
-        <lutece.library-notifygru.version>2.0.2-beta-01</lutece.library-notifygru.version>
+        <lutece.library-notifygru.version>2.0.2-SNAPSHOT</lutece.library-notifygru.version>
         <lutece.library-grubusiness.version>2.1.0-SNAPSHOT</lutece.library-grubusiness.version>
         <!-- Lutece appointment -->
         <lutece.plugin-appointment.version>4.1.0-SNAPSHOT</lutece.plugin-appointment.version>
