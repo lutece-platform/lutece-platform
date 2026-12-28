@@ -103,7 +103,7 @@
         <!-- Address -->
         <lutece.plugin-address.version>2.0.2-SNAPSHOT</lutece.plugin-address.version>
         <lutece.module-address-autocomplete.version>2.1.0-beta-01</lutece.module-address-autocomplete.version>
-        <lutece.module-genericattributes-address.version>3.1.0-beta-01</lutece.module-genericattributes-address.version>
+        <lutece.module-genericattributes-address.version>3.1.0-SNAPSHOT</lutece.module-genericattributes-address.version>
         <!--
         <lutece.plugin-carto.version>2.0.1-SNAPSHOT</lutece.plugin-carto.version>
         <lutece.module-genericattributes-cartography.version>2.0.1-SNAPSHOT</lutece.module-genericattributes-cartography.version>
