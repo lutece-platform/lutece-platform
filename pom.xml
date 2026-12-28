@@ -156,7 +156,7 @@
         <lutece.plugin-avatar.version>2.1.0-SNAPSHOT</lutece.plugin-avatar.version>
         <lutece.plugin-xmltransformer.version>2.1.0-beta-01</lutece.plugin-xmltransformer.version>
         <lutece.plugin-childpages.version>6.1.0-SNAPSHOT</lutece.plugin-childpages.version>
-        <lutece.plugin-linkpages.version>6.1.0-beta-01</lutece.plugin-linkpages.version>
+        <lutece.plugin-linkpages.version>6.1.0-SNAPSHOT</lutece.plugin-linkpages.version>
         <lutece.plugin-pagelinkservice.version>4.1.0-beta-01</lutece.plugin-pagelinkservice.version>
         <lutece.plugin-quicklinks.version>4.1.0-SNAPSHOT</lutece.plugin-quicklinks.version>
         <lutece.plugin-files2docs.version>2.1.0-SNAPSHOT</lutece.plugin-files2docs.version>
