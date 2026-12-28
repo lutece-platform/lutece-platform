@@ -184,7 +184,7 @@
         <lutece.module-kibana-forms.version>2.0.2-SNAPSHOT</lutece.module-kibana-forms.version>
 
         <!-- Others -->
-        <lutece.plugin-referencelist.version>2.1.0-beta-01</lutece.plugin-referencelist.version>
+        <lutece.plugin-referencelist.version>2.1.0-SNAPSHOT</lutece.plugin-referencelist.version>
         <lutece.plugin-genericattributes.version>3.2.0-SNAPSHOT</lutece.plugin-genericattributes.version>
         <lutece.module-genericattributes-openstreetmap.version>2.1.0-SNAPSHOT</lutece.module-genericattributes-openstreetmap.version>
         <lutece.plugin-asynchronousupload.version>2.1.0-SNAPSHOT</lutece.plugin-asynchronousupload.version>
