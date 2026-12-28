@@ -213,7 +213,7 @@
         <lutece.plugin-parser.version>2.0.0</lutece.plugin-parser.version>
         -->
         <!--
-        <lutece.plugin-wiki.version>6.0.1-SNAPSHOT</lutece.plugin-wiki.version>
+        <lutece.plugin-wiki.version>6.0.2-SNAPSHOT</lutece.plugin-wiki.version>
 		<lutece.module-wiki-quiz.version>2.0.0-SNAPSHOT</lutece.module-wiki-quiz.version>
         <lutece.module-wiki-ai.version>2.0.0-SNAPSHOT</lutece.module-wiki-ai.version>
 	    -->
