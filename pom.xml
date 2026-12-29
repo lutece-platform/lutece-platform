@@ -73,7 +73,7 @@
         <lutece.library-workgroup-api.version>2.0.1</lutece.library-workgroup-api.version>
         <lutece.library-priority-extension.version>1.0.1</lutece.library-priority-extension.version>
         <lutece.library-freemarker.version>2.2.1-SNAPSHOT</lutece.library-freemarker.version>
-        <lutece.library-lutece-resources.version>1.0.1-SNAPSHOT</lutece.library-lutece-resources.version>
+        <lutece.library-lutece-resources.version>1.0.2-SNAPSHOT</lutece.library-lutece-resources.version>
         
         <!-- Lutece forms -->
         <lutece.plugin-forms.version>4.1.0-SNAPSHOT</lutece.plugin-forms.version>
